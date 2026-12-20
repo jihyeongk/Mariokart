@@ -1,0 +1,5 @@
+# Extra packages for reinforcement learning (mk64_ai/rl_*.py). The base project only needs requirements.txt.
+-r requirements.txt
+gymnasium>=1.0,<2
+stable-baselines3>=2.3,<3
+torch>=2.2

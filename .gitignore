@@ -1,0 +1,10 @@
+runtime/
+recordings/
+datasets/
+models/
+.idea/
+__pycache__/
+.venv/
+*.z64
+*.n64
+*.v64
